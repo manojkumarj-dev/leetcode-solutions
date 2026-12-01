@@ -1,0 +1,2 @@
+# leetcode-solutions
+My daily Data Structures and Algorithms (DSA) practice using Python, focused on understanding problem-solving patterns, analytical thinking, writing optimized solutions, and preparing for technical interviews. Includes LeetCode solutions with explanations, approaches, and time and space complexity analysis.
