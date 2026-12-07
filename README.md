@@ -21,11 +21,13 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -34,5 +36,6 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
