@@ -8,6 +8,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | ------- |
 | [0001-two-sum](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -20,6 +21,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
 ## Math
@@ -70,6 +72,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 ## Quicksort
 |  |
 | ------- |
