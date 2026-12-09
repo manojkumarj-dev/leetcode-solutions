@@ -7,6 +7,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0001-two-sum) |
+| [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -18,6 +19,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
 ## Math
@@ -64,4 +66,16 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
