@@ -86,4 +86,16 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0147-insertion-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0147-insertion-sort-list) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
