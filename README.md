@@ -16,6 +16,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0238-product-of-array-except-self](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0560-subarray-sum-equals-k](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
@@ -24,6 +25,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0001-two-sum](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0560-subarray-sum-equals-k](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 ## Sorting
 |  |
 | ------- |
@@ -121,6 +123,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [0560-subarray-sum-equals-k](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 ## Binary Search
 |  |
 | ------- |
