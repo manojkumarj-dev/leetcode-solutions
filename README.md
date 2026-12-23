@@ -37,6 +37,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -68,6 +69,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
@@ -79,6 +81,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
@@ -98,6 +101,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | ------- |
 | [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0148-sort-list) |
 | [0189-rotate-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
@@ -113,6 +117,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0147-insertion-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0148-sort-list) |
 ## String
 |  |
 | ------- |
