@@ -7,6 +7,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0035-search-insert-position) |
@@ -82,6 +83,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0169-majority-element) |
@@ -161,6 +163,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0035-search-insert-position) |
