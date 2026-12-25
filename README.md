@@ -7,6 +7,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0001-two-sum) |
+| [0033-search-in-rotated-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0041-first-missing-positive](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0053-maximum-subarray](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
@@ -149,6 +150,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 ## Bit Manipulation
 |  |
