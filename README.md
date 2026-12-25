@@ -31,6 +31,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0560-subarray-sum-equals-k](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0724-find-pivot-index) |
+| [0875-koko-eating-bananas](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
@@ -168,6 +169,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0162-find-peak-element](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0287-find-the-duplicate-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 ## Bit Manipulation
 |  |
 | ------- |
