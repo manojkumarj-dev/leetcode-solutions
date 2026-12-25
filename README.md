@@ -17,6 +17,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0162-find-peak-element](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0179-largest-number) |
@@ -164,6 +165,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0035-search-insert-position](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0162-find-peak-element](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0287-find-the-duplicate-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0704-binary-search) |
 ## Bit Manipulation
