@@ -67,6 +67,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
@@ -141,6 +142,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0179-largest-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0179-largest-number) |
 ## Stack
 |  |
@@ -150,6 +152,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0022-generate-parentheses) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -200,4 +203,8 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
