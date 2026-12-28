@@ -21,6 +21,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0078-subsets](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0152-maximum-product-subarray](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0162-find-peak-element) |
@@ -188,6 +189,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0287-find-the-duplicate-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
@@ -223,6 +225,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0046-permutations](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
+| [0090-subsets-ii](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0090-subsets-ii) |
 ## Depth-First Search
 |  |
 | ------- |
