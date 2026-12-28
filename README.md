@@ -19,6 +19,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0074-search-a-2d-matrix](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -149,6 +150,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
 | [0179-largest-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0179-largest-number) |
 ## Stack
 |  |
@@ -210,6 +212,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
 ## Backtracking
 |  |
 | ------- |
@@ -219,4 +222,9 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0040-combination-sum-ii](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
