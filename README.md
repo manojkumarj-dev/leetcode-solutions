@@ -8,6 +8,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | ------- |
 | [0001-two-sum](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0015-3sum](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0035-search-insert-position) |
@@ -53,6 +54,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0147-insertion-sort-list) |
@@ -126,6 +128,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0148-sort-list) |
