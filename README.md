@@ -137,6 +137,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0189-rotate-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0844-backspace-string-compare](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 ## Quicksort
 |  |
 | ------- |
@@ -159,6 +160,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
 | [0179-largest-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0179-largest-number) |
 | [0394-decode-string](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0394-decode-string) |
+| [0844-backspace-string-compare](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 ## Stack
 |  |
 | ------- |
@@ -166,6 +168,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0155-min-stack](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0394-decode-string) |
 | [0739-daily-temperatures](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -247,4 +250,8 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0155-min-stack) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
