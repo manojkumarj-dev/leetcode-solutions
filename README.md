@@ -82,6 +82,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0053-maximum-subarray](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
+| [0392-is-subsequence](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -139,6 +140,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0189-rotate-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0392-is-subsequence](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0844-backspace-string-compare](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 ## Quicksort
 |  |
@@ -161,6 +163,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0022-generate-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
 | [0179-largest-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0179-largest-number) |
+| [0392-is-subsequence](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0394-decode-string) |
 | [0844-backspace-string-compare](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0844-backspace-string-compare) |
 ## Stack
