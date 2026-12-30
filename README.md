@@ -39,6 +39,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0560-subarray-sum-equals-k](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -160,6 +161,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0739-daily-temperatures](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -233,4 +235,8 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
