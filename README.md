@@ -45,6 +45,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0704-binary-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -73,6 +74,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0215-kth-largest-element-in-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0324-wiggle-sort-ii](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0324-wiggle-sort-ii) |
+| [0853-car-fleet](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0853-car-fleet) |
 | [0912-sort-an-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Math
@@ -188,6 +190,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0394-decode-string](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0394-decode-string) |
 | [0739-daily-temperatures](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0844-backspace-string-compare) |
+| [0853-car-fleet](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
 |  |
@@ -268,6 +271,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
 ## Design
 |  |
