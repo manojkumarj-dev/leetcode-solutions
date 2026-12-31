@@ -188,6 +188,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0394-decode-string](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0394-decode-string) |
 | [0739-daily-temperatures](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0844-backspace-string-compare) |
+| [0901-online-stock-span](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -267,12 +268,18 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
 ## Design
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0155-min-stack) |
+| [0901-online-stock-span](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
 ## Simulation
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0844-backspace-string-compare) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
