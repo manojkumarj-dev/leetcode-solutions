@@ -179,6 +179,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0071-simplify-path](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
 | [0179-largest-number](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0179-largest-number) |
 | [0392-is-subsequence](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0392-is-subsequence) |
@@ -189,6 +190,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | ------- |
 | [0020-valid-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0071-simplify-path](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0155-min-stack) |
