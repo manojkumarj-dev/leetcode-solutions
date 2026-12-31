@@ -25,6 +25,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | [0078-subsets](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -188,6 +189,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 | ------- |
 | [0020-valid-parentheses](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
@@ -274,6 +276,7 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0901-online-stock-span) |
@@ -295,4 +298,8 @@ My daily Data Structures and Algorithms (DSA) practice using Python, focused on 
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0232-implement-queue-using-stacks) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/manojkumarj-dev/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
